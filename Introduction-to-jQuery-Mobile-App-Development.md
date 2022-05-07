@@ -68,7 +68,41 @@ Let's talk about JavaScript first:
 * jQuery Mobile works on all popular smartphones and tablets.
 * jQuery Mobile uses HTML5 & CSS3 for laying out pages with minimal scripting.
 
+Here is a simple example of how jQuery Mobile works (you can run this code online using https://www.tutorialspoint.com/online_jquery_editor.php? 
 
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
+<script src="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+
+</head>
+<body>
+
+<div data-role="page" id="pageone">
+  <div data-role="main" class="ui-content">
+    <h2>Ordered List:</h2>
+    <ol data-role="listview">
+      <li><a href="#">List Item</a></li>
+      <li><a href="#">List Item</a></li>
+      <li><a href="#">List Item</a></li>
+    </ol>
+    <h2>Unordered List:</h2>
+    <ul data-role="listview">
+      <li><a href="#">List Item</a></li>
+      <li><a href="#">List Item</a></li>
+      <li><a href="#">List Item</a></li>
+    </ul>
+  </div>
+</div> 
+
+</body>
+</html>
+```
 
 # Useful Tools 
 There are a number of different tools that can be used to develop your first app. Here is a shortlist and their applications: 
