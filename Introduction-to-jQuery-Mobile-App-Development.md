@@ -4,21 +4,18 @@ jQuery Mobile, on the other hand, provides a set of touch-friendly UI widgets to
 
 # What is the difference between JavaScript and jQuery? 
 Let's talk about JavaScript first: 
-**JavaScript** is a major scripting programming language that is used to make websites more responsive and interactive. It is one of the pivoted parts alongside HTML and CSS which are used to create web pages. If HTML & CSS decorates and designed the web pages so, Javascript makes the web pages dynamic(we can say it gives them life). JavaScript is a major client-side language. It’s not only confined to websites development but also used in many desktop and server programs ( Node.js is the best-known example) and Some databases, like MongoDB and CouchDB, also use JavaScript.
-`<!DOCTYPE html>
-<html>
+**JavaScript** is a major scripting programming language that is used to make websites more responsive and interactive. It is one of the pivoted parts alongside HTML and CSS which are used to create web pages. If HTML & CSS decorates and designed the web pages so, Javascript makes the web pages dynamic(we can say it gives them life). JavaScript is a major client-side language. It’s not only confined to websites development but also used in many desktop and server programs ( Node.js is the best-known example) and Some databases, like MongoDB and CouchDB, also use JavaScript. Here is a simple example of how JavaScript works (you can run this code online using https://www.tutorialspoint.com/online_jquery_editor.php?
 
+
+```
+<!DOCTYPE html>
+<html>
 <body>
-	
 <p>A loop with a
 		<mark>continue</mark> statement.
 	</p>
-
 	<p>loop will skip the iteration where k = 7.</p>
-
 	<p id="maddy"></p>
-
-
 	<script>
 		var text = "";
 		var k;
@@ -31,9 +28,40 @@ Let's talk about JavaScript first:
 		document.getElementById("maddy").innerHTML = text;
 	</script>
 </body>
-
 </html>
-`
+
+**Query** is a framework for javaScript which developed from JavaScript. It is the most popular JavaScript library invented by John Resign and was released in January 2006 at BarCamp NYC. It is a free, open-source library and It’s a fast, concise, and rich-featured JavaScript library and also has cross-browser compatibility. The purpose of jQuery is to make life easier for the masses so that they can easily develop websites and browser-based applications using javaScript. Here is a simple example of how jQuery works (you can run this code online using https://www.tutorialspoint.com/online_jquery_editor.php?
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+	<script src=
+"https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
+	</script>
+	<script>
+		$(document).ready(function () {
+			$("#hide").click(function () {
+				$("h1").hide();
+			});
+			$("#show").click(function () {
+				$("h1").show();
+			});
+		});
+	</script>
+</head>
+<body>
+	<h1>
+		<mark>
+			On clicking the "Hide_me" button, I will disappear.
+		</mark>
+	</h1>
+	<button id="hide">Hide_me</button>
+	<button id="show">Show_me</button>
+</body>
+</html>
+
+
 
 # Useful Tools 
 There are a number of different tools that can be used to develop your first app. Here is a shortlist and their applications: 
