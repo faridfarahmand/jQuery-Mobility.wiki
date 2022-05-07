@@ -1,10 +1,15 @@
-# # Useful Tools 
+# What is jQuery 
+
+
+
+# Useful Tools 
 There are a number of different tools that can be used to develop your first app. Here is a shortlist and their applications: 
 * Draw.io can be used to mock up your application. 
 * Chart.js is often used to plot a graph: https://www.w3schools.com/ai/ai_chartjs.asp 
+* An online editor to check your jQuery code: https://www.tutorialspoint.com/online_jquery_editor.php 
 
-# # References 
+# References 
 Here are some references which have been used to develop the examples in this tutorial: 
 * Learning about the basics of jQuery: https://learn.jquery.com/jquery-mobile/getting-started/
-* Design your own theme in jQuery: https://themeroller.jquerymobile.com/ 
+* Design your own theme in jQuery: https://themeroller.jquerymobile.com/ - here is a long list of available tools: https://careerfoundry.com/en/blog/ux-design/free-wireframing-tools/. 
 * jQuery Interfaces: https://jqueryui.com/button/ 
