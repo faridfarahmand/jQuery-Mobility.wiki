@@ -29,15 +29,16 @@ Let's talk about JavaScript first:
 	</script>
 </body>
 </html>
+```
 
-**Query** is a framework for javaScript which developed from JavaScript. It is the most popular JavaScript library invented by John Resign and was released in January 2006 at BarCamp NYC. It is a free, open-source library and It’s a fast, concise, and rich-featured JavaScript library and also has cross-browser compatibility. The purpose of jQuery is to make life easier for the masses so that they can easily develop websites and browser-based applications using javaScript. Here is a simple example of how jQuery works (you can run this code online using https://www.tutorialspoint.com/online_jquery_editor.php?
+**jQuery** is a framework for javaScript which developed from JavaScript. It is the most popular JavaScript library invented by John Resign and was released in January 2006 at BarCamp NYC. It is a free, open-source library and It’s a fast, concise, and rich-featured JavaScript library and also has cross-browser compatibility. The purpose of jQuery is to make life easier for the masses so that they can easily develop websites and browser-based applications using javaScript. Here is a simple example of how jQuery works (you can run this code online using https://www.tutorialspoint.com/online_jquery_editor.php?
 
 ```
 <!DOCTYPE html>
 <html>
 <head>
-	<script src=
-"https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
+	<script 
+             src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
 	</script>
 	<script>
 		$(document).ready(function () {
@@ -52,14 +53,20 @@ Let's talk about JavaScript first:
 </head>
 <body>
 	<h1>
-		<mark>
-			On clicking the "Hide_me" button, I will disappear.
-		</mark>
+		<mark>On clicking the "Hide_me" button, I will disappear. </mark>
 	</h1>
 	<button id="hide">Hide_me</button>
 	<button id="show">Show_me</button>
 </body>
 </html>
+```
+
+**jQuery (or jQuery UI)** is a set of user interface components & features built on top of jQuery (i.e. it needs jQuery to work): buttons, dialog boxes, sliders, tabs, more advanced animations, drag/drop functionality. jQuery and jQueryUI are both designed to be added to your website if you want to add a particular feature, jQuery or jQueryUI might be able to help.
+
+**jQuery Mobile**, on the other hand, is a full framework that is built on jQuery and jQuery UI foundation. It makes use of features of both jQuery and jQueryUI to provide both UI components and API features for building mobile-friendly sites. In addition, jQuery Mobile also offers various native features that are specially made for mobile devices. Here are three key advantages of jQuery Mobile: 
+* jQuery Mobile is a framework for creating mobile web applications.
+* jQuery Mobile works on all popular smartphones and tablets.
+* jQuery Mobile uses HTML5 & CSS3 for laying out pages with minimal scripting.
 
 
 
