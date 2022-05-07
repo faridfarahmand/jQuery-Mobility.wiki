@@ -1,5 +1,6 @@
 # What is jQuery 
-
+If HTML and CSS provide structure and style in this analogy, JavaScript provides interactivity, allowing our stick figure to move. 
+jQuery Mobile, on the other hand, provides a set of touch-friendly UI widgets to support animated page transitions. 
 
 
 # Useful Tools 
