@@ -14,3 +14,5 @@ Here are some references which have been used to develop the examples in this tu
 * Learning about the basics of jQuery: https://learn.jquery.com/jquery-mobile/getting-started/
 * Design your own theme in jQuery: https://themeroller.jquerymobile.com/ - here is a long list of available tools: https://careerfoundry.com/en/blog/ux-design/free-wireframing-tools/. 
 * jQuery Interfaces: https://jqueryui.com/button/ 
+* Learn about JavaScript structure: https://www.codecademy.com/learn/build-interactive-websites/modules/web-dev-interactive-websites/cheatsheet  
+
