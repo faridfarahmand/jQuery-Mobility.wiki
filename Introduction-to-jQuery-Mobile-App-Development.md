@@ -109,6 +109,7 @@ There are a number of different tools that can be used to develop your first app
 * Draw.io can be used to mock up your application. 
 * Chart.js is often used to plot a graph: https://www.w3schools.com/ai/ai_chartjs.asp 
 * An online editor to check your jQuery code: https://www.tutorialspoint.com/online_jquery_editor.php 
+* Code for different elements: https://demos.jquerymobile.com/1.4.5/selectmenu/#&ui-state=dialog 
 
 # References 
 Here are some references which have been used to develop the examples in this tutorial: 
