@@ -4,3 +4,6 @@ https://demos.jquerymobile.com/1.4.5/button/
 
 ### Radio Buttons: 
 https://demos.jquerymobile.com/1.4.5/checkboxradio-radio/
+
+### Custom Select Menu
+https://demos.jquerymobile.com/1.4.5/selectmenu-custom/
